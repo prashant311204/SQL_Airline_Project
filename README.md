@@ -26,9 +26,10 @@ The analysis uses an airline dataset with fields such as origin airport, destina
 The notebook expects the data to be available in a MySQL database named `airports_db`, in a table named `airports_dataset`. The dataset itself is not included in this repository.
 
 ## How to Run
-1. Open the notebook in Jupyter Notebook or JupyterLab.
-2. Make sure MySQL is running and the `airports_dataset` table is available in `airports_db`.
-3. Run the notebook cells to perform the analysis.
+
+1. Open either SQL file in MySQL Workbench or another MySQL client.
+2. Make sure the `airports_dataset` table is available in the `airports_db` database.
+3. Run the queries to explore airline routes, passenger traffic, seat utilization, and travel trends.
 
 ## SQL Concepts Used
 - Aggregate functions and `GROUP BY`
